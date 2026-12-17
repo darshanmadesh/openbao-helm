@@ -1,6 +1,7 @@
 ## Unreleased
 
 - chore: bump openbao-snapshot-agent to v0.5.0
+- fix(deps): Update injector to v1.8.0
 
 ## 0.30.8
 
